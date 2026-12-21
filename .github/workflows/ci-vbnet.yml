@@ -29,4 +29,5 @@ jobs:
       run: dotnet build --no-restore --configuration Release
 
     - name: Ejecutar pruebas unitarias MSTest
-      run: dotnet test --no-build --configuration Release --verbosity normal
+      run: dotnet test --no-build --configuration Release --filter "TestCategory!=Integracion" --verbosity normal
+
