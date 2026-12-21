@@ -4,6 +4,7 @@
 Public Class OIDC_VulnerableTests
 
     <TestMethod>
+    <TestCategory("Integracion")>
     Public Sub BuscarAutorInseguro_IdDiez_EjecutaSinError()
         Try
             Dim autor As String = OIDC_Vulnerable.BuscarAutorInseguro("10")
